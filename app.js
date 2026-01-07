@@ -16,6 +16,9 @@ app.use(cookieParser());
 const authRouter=require("./src/routes/auth");
 const profileRouter=require("./src/routes/profile");
 const requestRouter=require("./src/routes/request");
+app.use("/", authRouter);
+app.use("/", profileRouter);
+app.use("/", requestRouter); 
 //  app.post("/login",async(req,res)=>{
 // //     try{
 // //     const {emailId,password}=req.body;
